@@ -1,0 +1,25 @@
+Extraction ID,Title,Field,reviewer1,reviewer2,Agree?,final_adjudicated,adjudication_reason
+X01,The Optimization of Chillers Air-Conditioning in Thailand Supermarkets using a Retail Energy Management System (REMS),Evidence,Field,Field,YES,,
+X01,The Optimization of Chillers Air-Conditioning in Thailand Supermarkets using a Retail Energy Management System (REMS),Own figure,Yes,Yes,YES,,
+X01,The Optimization of Chillers Air-Conditioning in Thailand Supermarkets using a Retail Energy Management System (REMS),Footprint,Not counted,Not counted,YES,,
+X01,The Optimization of Chillers Air-Conditioning in Thailand Supermarkets using a Retail Energy Management System (REMS),Rebound,Not discussed,Not discussed,YES,,
+X02,Improvements of Machine Learning forecasting for perishable food sales in real-world grocers,Evidence,Simulation,Model (real data),NO,Model (real data),"Model dilatih dan dievaluasi pada data riil 3 grosir Austria, bukan data sintetis, tetapi tidak dijalankan di toko; kategori Model (real data) paling tepat (bukan Simulation sintetis, bukan Field)."
+X02,Improvements of Machine Learning forecasting for perishable food sales in real-world grocers,Own figure,Yes,Yes,YES,,
+X02,Improvements of Machine Learning forecasting for perishable food sales in real-world grocers,Footprint,Mentioned only,Not counted,NO,Mentioned only,R1 mencatat ada penyebutan kebutuhan komputasi; catatan R2 juga mengakuinya tetapi tidak dihitung sebagai beban. Itu definisi Mentioned only. Keyakinan sedang: cek cepat teks lengkap.
+X02,Improvements of Machine Learning forecasting for perishable food sales in real-world grocers,Rebound,Not discussed,Not discussed,YES,,
+X03,Rebalancing and Clearance Pricing of Near-Expiry Inventory in,Evidence,Field,Field,YES,,
+X03,Rebalancing and Clearance Pricing of Near-Expiry Inventory in,Own figure,Yes,Yes,YES,,
+X03,Rebalancing and Clearance Pricing of Near-Expiry Inventory in,Footprint,Not counted,Not counted,YES,,
+X03,Rebalancing and Clearance Pricing of Near-Expiry Inventory in,Rebound,Not discussed,Not discussed,YES,,
+X04,A Simulation Environment for Reducing Food Waste via Reinforcement Learning,Evidence,Simulation,Simulation,YES,,
+X04,A Simulation Environment for Reducing Food Waste via Reinforcement Learning,Own figure,Yes,Yes,YES,,
+X04,A Simulation Environment for Reducing Food Waste via Reinforcement Learning,Footprint,Not counted,Not counted,YES,,
+X04,A Simulation Environment for Reducing Food Waste via Reinforcement Learning,Rebound,Not discussed,Not discussed,YES,,
+X05,Optimal pricing and donation policy for fresh goods,Evidence,Simulation,Lab/theory,NO,Lab/theory,"Model analitik dengan studi numerik berparameter dari studi kasus lain, tanpa data operasi nyata; angka lingkungan bersifat teoretis (setuju R2)."
+X05,Optimal pricing and donation policy for fresh goods,Own figure,Yes,Yes,YES,,
+X05,Optimal pricing and donation policy for fresh goods,Footprint,Not counted,Not counted,YES,,
+X05,Optimal pricing and donation policy for fresh goods,Rebound,Not discussed,Not discussed,YES,,
+X06,Early Detection of Refrigerant Leakage Using LSTM-Based-Autoencoder for Supermarket Refrigeration Systems,Evidence,Simulation,Simulation,YES,,
+X06,Early Detection of Refrigerant Leakage Using LSTM-Based-Autoencoder for Supermarket Refrigeration Systems,Own figure,Partial,Partial,YES,,
+X06,Early Detection of Refrigerant Leakage Using LSTM-Based-Autoencoder for Supermarket Refrigeration Systems,Footprint,Not counted,Not counted,YES,,
+X06,Early Detection of Refrigerant Leakage Using LSTM-Based-Autoencoder for Supermarket Refrigeration Systems,Rebound,Not discussed,Not discussed,YES,,
