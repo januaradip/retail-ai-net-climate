@@ -1,0 +1,722 @@
+{
+ "s ~ U(0.5, 1)": {
+  "beneficial": 18,
+  "burdening": 1,
+  "uncertain": 0,
+  "C_median_positive": 18,
+  "C_P95": 18,
+  "rows": [
+   {
+    "id": "33",
+    "label": "Saengsikhiao 2024, chiller REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.61,
+    "PC": 100.0,
+    "C50": 31.61
+   },
+   {
+    "id": "32",
+    "label": "Thomyapitak 2024, AC REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.47,
+    "PC": 100.0,
+    "C50": 3.47
+   },
+   {
+    "id": "68",
+    "label": "Kim & Braun 2017, rooftop MPC\u2020",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 7.74,
+    "PC": 100.0,
+    "C50": 7.74
+   },
+   {
+    "id": "71",
+    "label": "Nutaro 2015, defrost on demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.15,
+    "PC": 100.0,
+    "C50": 3.15
+   },
+   {
+    "id": "S1",
+    "label": "Maiorino 2022, ANN on/off",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.46,
+    "PC": 100.0,
+    "C50": 3.46
+   },
+   {
+    "id": "24",
+    "label": "Haffmans 2024, sensor-bias FTC",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.27,
+    "PC": 100.0,
+    "C50": 3.27
+   },
+   {
+    "id": "13",
+    "label": "Zhou 2026, clearance pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 18.48,
+    "PC": 100.0,
+    "C50": 18.48
+   },
+   {
+    "id": "28",
+    "label": "Sanders 2024, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 15.26,
+    "PC": 100.0,
+    "C50": 15.26
+   },
+   {
+    "id": "91a",
+    "label": "Chehrazi 2025, ESL only",
+    "sell_more": true,
+    "P": 0.0,
+    "P50": -1.88,
+    "PC": 0.0,
+    "C50": -1.88
+   },
+   {
+    "id": "91b",
+    "label": "Chehrazi 2025, ESL + inventory",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 5.88,
+    "PC": 100.0,
+    "C50": 5.88
+   },
+   {
+    "id": "14",
+    "label": "Yin 2026, censored demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 40.63,
+    "PC": 100.0,
+    "C50": 40.63
+   },
+   {
+    "id": "7",
+    "label": "Grasmann & Musliu 2026, ML forecast",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.56,
+    "PC": 100.0,
+    "C50": 31.56
+   },
+   {
+    "id": "6",
+    "label": "Haijema 2026, expiry discount",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 31.24,
+    "PC": 100.0,
+    "C50": 15.36
+   },
+   {
+    "id": "40",
+    "label": "Scholz & Kulko 2022, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 27.67,
+    "PC": 100.0,
+    "C50": 12.15
+   },
+   {
+    "id": "8",
+    "label": "Riesenegger & H\u00fcbner 2026, markdown",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 69.77,
+    "PC": 100.0,
+    "C50": 34.49
+   },
+   {
+    "id": "64",
+    "label": "Moustafa 2018, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 40.64,
+    "PC": 100.0,
+    "C50": 18.59
+   },
+   {
+    "id": "11",
+    "label": "Soundaryan 2026, e-cart markdown",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 27.52,
+    "PC": 100.0,
+    "C50": 12.07
+   },
+   {
+    "id": "31",
+    "label": "Li 2024, vegetable pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 8.94,
+    "PC": 100.0,
+    "C50": 8.94
+   },
+   {
+    "id": "20",
+    "label": "Turazza 2025, federated forecasting",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 5.61,
+    "PC": 100.0,
+    "C50": 5.61
+   }
+  ]
+ },
+ "s = 0.5": {
+  "beneficial": 18,
+  "burdening": 1,
+  "uncertain": 0,
+  "C_median_positive": 18,
+  "C_P95": 18,
+  "rows": [
+   {
+    "id": "33",
+    "label": "Saengsikhiao 2024, chiller REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.61,
+    "PC": 100.0,
+    "C50": 31.61
+   },
+   {
+    "id": "32",
+    "label": "Thomyapitak 2024, AC REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.47,
+    "PC": 100.0,
+    "C50": 3.47
+   },
+   {
+    "id": "68",
+    "label": "Kim & Braun 2017, rooftop MPC\u2020",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 7.73,
+    "PC": 100.0,
+    "C50": 7.73
+   },
+   {
+    "id": "71",
+    "label": "Nutaro 2015, defrost on demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.15,
+    "PC": 100.0,
+    "C50": 3.15
+   },
+   {
+    "id": "S1",
+    "label": "Maiorino 2022, ANN on/off",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.48,
+    "PC": 100.0,
+    "C50": 3.48
+   },
+   {
+    "id": "24",
+    "label": "Haffmans 2024, sensor-bias FTC",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.27,
+    "PC": 100.0,
+    "C50": 3.27
+   },
+   {
+    "id": "13",
+    "label": "Zhou 2026, clearance pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 12.36,
+    "PC": 100.0,
+    "C50": 12.36
+   },
+   {
+    "id": "28",
+    "label": "Sanders 2024, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 9.24,
+    "PC": 100.0,
+    "C50": 9.24
+   },
+   {
+    "id": "91a",
+    "label": "Chehrazi 2025, ESL only",
+    "sell_more": true,
+    "P": 0.0,
+    "P50": -2.28,
+    "PC": 0.0,
+    "C50": -2.28
+   },
+   {
+    "id": "91b",
+    "label": "Chehrazi 2025, ESL + inventory",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 2.94,
+    "PC": 100.0,
+    "C50": 2.94
+   },
+   {
+    "id": "14",
+    "label": "Yin 2026, censored demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 40.63,
+    "PC": 100.0,
+    "C50": 40.63
+   },
+   {
+    "id": "7",
+    "label": "Grasmann & Musliu 2026, ML forecast",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.55,
+    "PC": 100.0,
+    "C50": 31.55
+   },
+   {
+    "id": "6",
+    "label": "Haijema 2026, expiry discount",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 20.95,
+    "PC": 100.0,
+    "C50": 10.26
+   },
+   {
+    "id": "40",
+    "label": "Scholz & Kulko 2022, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 18.14,
+    "PC": 100.0,
+    "C50": 7.41
+   },
+   {
+    "id": "8",
+    "label": "Riesenegger & H\u00fcbner 2026, markdown",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 46.9,
+    "PC": 100.0,
+    "C50": 23.13
+   },
+   {
+    "id": "64",
+    "label": "Moustafa 2018, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 26.34,
+    "PC": 100.0,
+    "C50": 11.49
+   },
+   {
+    "id": "11",
+    "label": "Soundaryan 2026, e-cart markdown",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 17.5,
+    "PC": 100.0,
+    "C50": 7.1
+   },
+   {
+    "id": "31",
+    "label": "Li 2024, vegetable pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 4.99,
+    "PC": 100.0,
+    "C50": 4.99
+   },
+   {
+    "id": "20",
+    "label": "Turazza 2025, federated forecasting",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 5.62,
+    "PC": 100.0,
+    "C50": 5.62
+   }
+  ]
+ },
+ "s = 0.25": {
+  "beneficial": 17,
+  "burdening": 1,
+  "uncertain": 1,
+  "C_median_positive": 17,
+  "C_P95": 15,
+  "rows": [
+   {
+    "id": "33",
+    "label": "Saengsikhiao 2024, chiller REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.61,
+    "PC": 100.0,
+    "C50": 31.61
+   },
+   {
+    "id": "32",
+    "label": "Thomyapitak 2024, AC REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.47,
+    "PC": 100.0,
+    "C50": 3.47
+   },
+   {
+    "id": "68",
+    "label": "Kim & Braun 2017, rooftop MPC\u2020",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 7.72,
+    "PC": 100.0,
+    "C50": 7.72
+   },
+   {
+    "id": "71",
+    "label": "Nutaro 2015, defrost on demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.15,
+    "PC": 100.0,
+    "C50": 3.15
+   },
+   {
+    "id": "S1",
+    "label": "Maiorino 2022, ANN on/off",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.47,
+    "PC": 100.0,
+    "C50": 3.47
+   },
+   {
+    "id": "24",
+    "label": "Haffmans 2024, sensor-bias FTC",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.26,
+    "PC": 100.0,
+    "C50": 3.26
+   },
+   {
+    "id": "13",
+    "label": "Zhou 2026, clearance pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 6.04,
+    "PC": 100.0,
+    "C50": 6.04
+   },
+   {
+    "id": "28",
+    "label": "Sanders 2024, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 3.05,
+    "PC": 100.0,
+    "C50": 3.05
+   },
+   {
+    "id": "91a",
+    "label": "Chehrazi 2025, ESL only",
+    "sell_more": true,
+    "P": 0.0,
+    "P50": -2.69,
+    "PC": 0.0,
+    "C50": -2.69
+   },
+   {
+    "id": "91b",
+    "label": "Chehrazi 2025, ESL + inventory",
+    "sell_more": true,
+    "P": 44.9,
+    "P50": -0.08,
+    "PC": 44.9,
+    "C50": -0.08
+   },
+   {
+    "id": "14",
+    "label": "Yin 2026, censored demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 40.64,
+    "PC": 100.0,
+    "C50": 40.64
+   },
+   {
+    "id": "7",
+    "label": "Grasmann & Musliu 2026, ML forecast",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.55,
+    "PC": 100.0,
+    "C50": 31.55
+   },
+   {
+    "id": "6",
+    "label": "Haijema 2026, expiry discount",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 10.33,
+    "PC": 100.0,
+    "C50": 4.99
+   },
+   {
+    "id": "40",
+    "label": "Scholz & Kulko 2022, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 7.52,
+    "PC": 90.6,
+    "C50": 2.14
+   },
+   {
+    "id": "8",
+    "label": "Riesenegger & H\u00fcbner 2026, markdown",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 23.31,
+    "PC": 100.0,
+    "C50": 11.43
+   },
+   {
+    "id": "64",
+    "label": "Moustafa 2018, dynamic pricing",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 11.6,
+    "PC": 100.0,
+    "C50": 4.17
+   },
+   {
+    "id": "11",
+    "label": "Soundaryan 2026, e-cart markdown",
+    "sell_more": true,
+    "P": 100.0,
+    "P50": 7.18,
+    "PC": 99.5,
+    "C50": 1.99
+   },
+   {
+    "id": "31",
+    "label": "Li 2024, vegetable pricing",
+    "sell_more": true,
+    "P": 90.8,
+    "P50": 0.94,
+    "PC": 90.8,
+    "C50": 0.94
+   },
+   {
+    "id": "20",
+    "label": "Turazza 2025, federated forecasting",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 5.61,
+    "PC": 100.0,
+    "C50": 5.61
+   }
+  ]
+ },
+ "s ~ U(0, 1)": {
+  "beneficial": 15,
+  "burdening": 1,
+  "uncertain": 3,
+  "C_median_positive": 18,
+  "C_P95": 12,
+  "rows": [
+   {
+    "id": "33",
+    "label": "Saengsikhiao 2024, chiller REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.61,
+    "PC": 100.0,
+    "C50": 31.61
+   },
+   {
+    "id": "32",
+    "label": "Thomyapitak 2024, AC REMS",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.46,
+    "PC": 100.0,
+    "C50": 3.46
+   },
+   {
+    "id": "68",
+    "label": "Kim & Braun 2017, rooftop MPC\u2020",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 7.75,
+    "PC": 100.0,
+    "C50": 7.75
+   },
+   {
+    "id": "71",
+    "label": "Nutaro 2015, defrost on demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.15,
+    "PC": 100.0,
+    "C50": 3.15
+   },
+   {
+    "id": "S1",
+    "label": "Maiorino 2022, ANN on/off",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.48,
+    "PC": 100.0,
+    "C50": 3.48
+   },
+   {
+    "id": "24",
+    "label": "Haffmans 2024, sensor-bias FTC",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 3.28,
+    "PC": 100.0,
+    "C50": 3.28
+   },
+   {
+    "id": "13",
+    "label": "Zhou 2026, clearance pricing",
+    "sell_more": true,
+    "P": 98.9,
+    "P50": 12.23,
+    "PC": 98.9,
+    "C50": 12.23
+   },
+   {
+    "id": "28",
+    "label": "Sanders 2024, dynamic pricing",
+    "sell_more": true,
+    "P": 87.0,
+    "P50": 9.13,
+    "PC": 87.0,
+    "C50": 9.13
+   },
+   {
+    "id": "91a",
+    "label": "Chehrazi 2025, ESL only",
+    "sell_more": true,
+    "P": 0.0,
+    "P50": -2.31,
+    "PC": 0.0,
+    "C50": -2.31
+   },
+   {
+    "id": "91b",
+    "label": "Chehrazi 2025, ESL + inventory",
+    "sell_more": true,
+    "P": 73.8,
+    "P50": 2.87,
+    "PC": 73.8,
+    "C50": 2.87
+   },
+   {
+    "id": "14",
+    "label": "Yin 2026, censored demand",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 40.63,
+    "PC": 100.0,
+    "C50": 40.63
+   },
+   {
+    "id": "7",
+    "label": "Grasmann & Musliu 2026, ML forecast",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 31.56,
+    "PC": 100.0,
+    "C50": 31.56
+   },
+   {
+    "id": "6",
+    "label": "Haijema 2026, expiry discount",
+    "sell_more": true,
+    "P": 99.3,
+    "P50": 20.74,
+    "PC": 98.6,
+    "C50": 10.15
+   },
+   {
+    "id": "40",
+    "label": "Scholz & Kulko 2022, dynamic pricing",
+    "sell_more": true,
+    "P": 91.9,
+    "P50": 16.41,
+    "PC": 83.6,
+    "C50": 6.56
+   },
+   {
+    "id": "8",
+    "label": "Riesenegger & H\u00fcbner 2026, markdown",
+    "sell_more": true,
+    "P": 99.7,
+    "P50": 46.45,
+    "PC": 99.4,
+    "C50": 22.92
+   },
+   {
+    "id": "64",
+    "label": "Moustafa 2018, dynamic pricing",
+    "sell_more": true,
+    "P": 94.6,
+    "P50": 26.06,
+    "PC": 89.0,
+    "C50": 11.35
+   },
+   {
+    "id": "11",
+    "label": "Soundaryan 2026, e-cart markdown",
+    "sell_more": true,
+    "P": 92.3,
+    "P50": 17.31,
+    "PC": 84.3,
+    "C50": 7.0
+   },
+   {
+    "id": "31",
+    "label": "Li 2024, vegetable pricing",
+    "sell_more": true,
+    "P": 80.3,
+    "P50": 4.91,
+    "PC": 80.3,
+    "C50": 4.91
+   },
+   {
+    "id": "20",
+    "label": "Turazza 2025, federated forecasting",
+    "sell_more": false,
+    "P": 100.0,
+    "P50": 5.62,
+    "PC": 100.0,
+    "C50": 5.62
+   }
+  ]
+ }
+}

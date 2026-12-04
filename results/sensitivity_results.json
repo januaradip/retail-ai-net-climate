@@ -1,0 +1,204 @@
+[
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Base (scenario C)"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.35,
+  "fails": [
+   "91a"
+  ],
+  "test": "Waste emission factor fixed at 1.0 kg CO2e/kg"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.83,
+  "fails": [
+   "91a"
+  ],
+  "test": "Waste emission factor 2.5 kg CO2e/kg (FAO global mean)"
+ },
+ {
+  "net_pos_median": 19,
+  "robust_p95": 18,
+  "min_ratio": 1.26,
+  "fails": [],
+  "test": "Waste emission factor 3.8 kg CO2e/kg (US retail, ReFED)"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.48,
+  "fails": [
+   "91a"
+  ],
+  "test": "Rebound 0-50%"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.33,
+  "fails": [
+   "91a"
+  ],
+  "test": "Rebound fixed at 50%"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Simulation deflator halved (0.25)"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 17,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Server 400 W, not shared"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "IoT 100-300 nodes"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.37,
+  "fails": [
+   "91a"
+  ],
+  "test": "ESL burden x1.5"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "All grids at Indonesia (0.68 kg/kWh)"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Small store (0.25x waste and devices)"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 18,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Hypermarket (3x waste and devices)"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 17,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Single-category claims restricted to their category"
+ },
+ {
+  "net_pos_median": 18,
+  "robust_p95": 16,
+  "min_ratio": 0.55,
+  "fails": [
+   "91a"
+  ],
+  "test": "Software upper bound: 400 W server, not shared, + 1-3 MWh/yr retraining and data"
+ },
+ {
+  "net_pos_median": 16,
+  "robust_p95": 13,
+  "min_ratio": 0.45,
+  "fails": [
+   "71",
+   "24",
+   "91a"
+  ],
+  "test": "Full stack SW+IoT+ESL for every study"
+ },
+ {
+  "net_pos_median": 15,
+  "robust_p95": 10,
+  "min_ratio": 0.14,
+  "fails": [
+   "91a",
+   "40",
+   "11",
+   "20"
+  ],
+  "test": "All adverse combined, own stack"
+ },
+ {
+  "net_pos_median": 6,
+  "robust_p95": 3,
+  "min_ratio": 0.07,
+  "fails": [
+   "32",
+   "68",
+   "71",
+   "S1",
+   "24",
+   "91a",
+   "91b",
+   "6",
+   "40",
+   "64",
+   "11",
+   "31",
+   "20"
+  ],
+  "test": "All adverse combined, full stack"
+ },
+ {
+  "net_pos_median": 2,
+  "robust_p95": 1,
+  "min_ratio": 0.04,
+  "fails": [
+   "32",
+   "71",
+   "S1",
+   "24",
+   "13",
+   "28",
+   "91a",
+   "91b",
+   "14",
+   "7",
+   "6",
+   "40",
+   "8",
+   "64",
+   "11",
+   "31",
+   "20"
+  ],
+  "test": "All adverse, full stack, small store"
+ }
+]

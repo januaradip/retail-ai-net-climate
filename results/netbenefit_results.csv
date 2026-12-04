@@ -1,0 +1,20 @@
+id,study,evidence,mechanism,stack,grid,benefit_lo,benefit_hi,burden_P5,burden_P50,burden_P95,NB_A_P50,P_A,NB_B_P50,P_B,NB_C_P5,NB_C_P50,NB_C_P95,P_C
+33,"Saengsikhiao 2024, chiller REMS",field,energy,IoT,THA,32.09,32.09,0.29,0.48,0.68,31.61,100.0,31.61,100.0,31.41,31.61,31.8,100.0
+32,"Thomyapitak 2024, AC REMS",field,energy,IoT,THA,3.04,4.86,0.29,0.48,0.68,3.46,100.0,3.46,100.0,2.63,3.46,4.31,100.0
+68,"Kim & Braun 2017, rooftop MPC†",field,energy,IoT,USA,3.18,13.0,0.21,0.35,0.49,7.72,100.0,7.72,100.0,3.33,7.72,12.16,100.0
+71,"Nutaro 2015, defrost on demand",lab,energy,SW,USA,3.32,3.32,0.09,0.17,0.63,3.15,100.0,3.15,100.0,2.69,3.15,3.23,100.0
+S1,"Maiorino 2022, ANN on/off",lab,energy,SW,ITA,1.44,5.88,0.07,0.14,0.51,3.46,100.0,3.46,100.0,1.47,3.46,5.48,100.0
+24,"Haffmans 2024, sensor-bias FTC",model,energy,SW,GLOBAL,1.39,5.7,0.11,0.2,0.75,3.26,100.0,3.26,100.0,1.33,3.26,5.23,100.0
+13,"Zhou 2026, clearance pricing",field,waste,SW,GLOBAL,27.78,31.74,0.11,0.2,0.75,29.48,100.0,24.99,100.0,20.69,24.99,29.55,100.0
+28,"Sanders 2024, dynamic pricing",model,waste,ESL,GLOBAL,29.12,29.12,2.35,3.1,4.1,26.02,100.0,21.63,100.0,17.62,21.63,25.63,100.0
+91a,"Chehrazi 2025, ESL only",model,waste,ESL,GLOBAL,1.93,1.93,2.35,3.1,4.1,-1.17,0.2,-1.46,0.1,-2.5,-1.46,-0.66,0.1
+91b,"Chehrazi 2025, ESL + inventory",model,waste,ESL,GLOBAL,14.28,14.28,2.35,3.1,4.1,11.18,100.0,9.0,100.0,6.85,9.0,11.13,100.0
+14,"Yin 2026, censored demand",model,waste,SW,GLOBAL,48.1,48.1,0.11,0.2,0.75,47.9,100.0,40.63,100.0,34.12,40.63,47.1,100.0
+7,"Grasmann & Musliu 2026, ML forecast",model,waste,SW,GLOBAL,37.43,37.43,0.11,0.2,0.75,37.23,100.0,31.56,100.0,26.48,31.56,36.6,100.0
+6,"Haijema 2026, expiry discount",lab,waste,SW,GLOBAL,49.91,49.91,0.11,0.2,0.76,49.71,100.0,42.17,100.0,17.43,20.79,24.13,100.0
+40,"Scholz & Kulko 2022, dynamic pricing",sim,waste,ESL,GLOBAL,26.34,74.87,2.35,3.1,4.1,47.52,100.0,39.5,100.0,8.65,18.02,28.96,100.0
+8,"Riesenegger & Hübner 2026, markdown",sim,waste,SW,GLOBAL,110.92,110.92,0.11,0.2,0.75,110.72,100.0,94.06,100.0,39.09,46.54,53.95,100.0
+64,"Moustafa 2018, dynamic pricing",sim,waste,ESL,GLOBAL,69.32,69.32,2.35,3.1,4.1,66.22,100.0,55.81,100.0,21.42,26.12,30.82,100.0
+11,"Soundaryan 2026, e-cart markdown",sim,waste,ESL,GLOBAL,48.53,48.53,2.35,3.1,4.1,45.43,100.0,38.14,100.0,13.98,17.34,20.7,100.0
+31,"Li 2024, vegetable pricing",model,waste,ESL,GLOBAL,19.12,19.12,2.35,3.1,4.1,16.02,100.0,13.12,100.0,10.38,13.12,15.85,100.0
+20,"Turazza 2025, federated forecasting",model,waste,SW,GLOBAL,6.93,6.93,0.11,0.2,0.76,6.73,100.0,5.61,100.0,4.65,5.61,6.61,100.0

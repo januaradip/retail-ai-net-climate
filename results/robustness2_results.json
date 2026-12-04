@@ -1,0 +1,227 @@
+{
+ "thresholds": {
+  "90/10 A": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "90/10 B": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "90/10 C": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "80/20 A": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "80/20 B": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "80/20 C": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "95/5 A": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "95/5 B": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  },
+  "95/5 C": {
+   "beneficial": 18,
+   "uncertain": 0,
+   "burdening": 1
+  }
+ },
+ "realisation": [
+  {
+   "id": "33",
+   "label": "Saengsikhiao 2024, chiller REMS",
+   "ev": "field",
+   "share_req_p50": 1.5,
+   "share_req_p95": 2.1,
+   "p_unknown_share": 98.5
+  },
+  {
+   "id": "32",
+   "label": "Thomyapitak 2024, AC REMS",
+   "ev": "field",
+   "share_req_p50": 12.3,
+   "share_req_p95": 18.7,
+   "p_unknown_share": 87.5
+  },
+  {
+   "id": "68",
+   "label": "Kim & Braun 2017, rooftop MPC\u2020",
+   "ev": "field",
+   "share_req_p50": 4.3,
+   "share_req_p95": 10.2,
+   "p_unknown_share": 95.0
+  },
+  {
+   "id": "71",
+   "label": "Nutaro 2015, defrost on demand",
+   "ev": "lab",
+   "share_req_p50": 5.1,
+   "share_req_p95": 19.3,
+   "p_unknown_share": 92.9
+  },
+  {
+   "id": "S1",
+   "label": "Maiorino 2022, ANN on/off",
+   "ev": "lab",
+   "share_req_p50": 4.2,
+   "share_req_p95": 16.8,
+   "p_unknown_share": 94.1
+  },
+  {
+   "id": "24",
+   "label": "Haffmans 2024, sensor-bias FTC",
+   "ev": "model",
+   "share_req_p50": 6.4,
+   "share_req_p95": 25.3,
+   "p_unknown_share": 91.0
+  },
+  {
+   "id": "13",
+   "label": "Zhou 2026, clearance pricing",
+   "ev": "field",
+   "share_req_p50": 0.8,
+   "share_req_p95": 3.0,
+   "p_unknown_share": 99.0
+  },
+  {
+   "id": "28",
+   "label": "Sanders 2024, dynamic pricing",
+   "ev": "model",
+   "share_req_p50": 12.6,
+   "share_req_p95": 17.5,
+   "p_unknown_share": 87.2
+  },
+  {
+   "id": "91a",
+   "label": "Chehrazi 2025, ESL only",
+   "ev": "model",
+   "share_req_p50": 189.9,
+   "share_req_p95": 263.7,
+   "p_unknown_share": 0.0
+  },
+  {
+   "id": "91b",
+   "label": "Chehrazi 2025, ESL + inventory",
+   "ev": "model",
+   "share_req_p50": 25.7,
+   "share_req_p95": 35.6,
+   "p_unknown_share": 73.7
+  },
+  {
+   "id": "14",
+   "label": "Yin 2026, censored demand",
+   "ev": "model",
+   "share_req_p50": 0.5,
+   "share_req_p95": 1.8,
+   "p_unknown_share": 99.3
+  },
+  {
+   "id": "7",
+   "label": "Grasmann & Musliu 2026, ML forecast",
+   "ev": "model",
+   "share_req_p50": 0.6,
+   "share_req_p95": 2.4,
+   "p_unknown_share": 99.2
+  },
+  {
+   "id": "6",
+   "label": "Haijema 2026, expiry discount",
+   "ev": "lab",
+   "share_req_p50": 0.5,
+   "share_req_p95": 1.8,
+   "p_unknown_share": 99.3
+  },
+  {
+   "id": "40",
+   "label": "Scholz & Kulko 2022, dynamic pricing",
+   "ev": "sim",
+   "share_req_p50": 7.4,
+   "share_req_p95": 13.9,
+   "p_unknown_share": 91.9
+  },
+  {
+   "id": "8",
+   "label": "Riesenegger & H\u00fcbner 2026, markdown",
+   "ev": "sim",
+   "share_req_p50": 0.2,
+   "share_req_p95": 0.8,
+   "p_unknown_share": 99.7
+  },
+  {
+   "id": "64",
+   "label": "Moustafa 2018, dynamic pricing",
+   "ev": "sim",
+   "share_req_p50": 5.3,
+   "share_req_p95": 7.3,
+   "p_unknown_share": 94.5
+  },
+  {
+   "id": "11",
+   "label": "Soundaryan 2026, e-cart markdown",
+   "ev": "sim",
+   "share_req_p50": 7.6,
+   "share_req_p95": 10.5,
+   "p_unknown_share": 92.1
+  },
+  {
+   "id": "31",
+   "label": "Li 2024, vegetable pricing",
+   "ev": "model",
+   "share_req_p50": 19.2,
+   "share_req_p95": 26.6,
+   "p_unknown_share": 80.5
+  },
+  {
+   "id": "20",
+   "label": "Turazza 2025, federated forecasting",
+   "ev": "model",
+   "share_req_p50": 3.4,
+   "share_req_p95": 12.9,
+   "p_unknown_share": 95.1
+  }
+ ],
+ "realisation_summary": {
+  "max_share_req_p50": 25.7,
+  "n_share_req_below_10": 14,
+  "n_share_req_below_25": 17,
+  "n_p_unknown_gt_90": 14
+ },
+ "wide_deflator": {
+  "n": 19,
+  "net_pos_median": 18,
+  "p_gt_90": 18,
+  "p_lt_10": 1,
+  "fails": [
+   "91a"
+  ]
+ },
+ "no_conference": {
+  "n": 14,
+  "net_pos_median": 13,
+  "p_gt_90": 13,
+  "p_lt_10": 1,
+  "fails": [
+   "91a"
+  ]
+ }
+}

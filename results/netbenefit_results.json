@@ -1,0 +1,740 @@
+{
+ "rstar": [
+  1.29,
+  2.16,
+  3.82
+ ],
+ "sim_median_t": 60.0,
+ "field_t": 29.76,
+ "model_median_t": 24.12,
+ "deflator_sim": 0.496,
+ "pct": {
+  "sim": 43.2,
+  "model": 17.4,
+  "field": 21.5,
+  "lab": [
+   36.0
+  ]
+ },
+ "n": {
+  "sim": 4,
+  "model": 6,
+  "lab": 1
+ },
+ "rows": [
+  {
+   "id": "33",
+   "label": "Saengsikhiao 2024, chiller REMS",
+   "ev": "field",
+   "mech": "energy",
+   "stack": "IoT",
+   "grid": "THA",
+   "benefit": [
+    32.09,
+    32.09
+   ],
+   "burden": [
+    0.29,
+    0.48,
+    0.68
+   ],
+   "ratio_med": 66.3,
+   "A": [
+    31.41,
+    31.61,
+    31.8
+   ],
+   "pA": 100.0,
+   "B": [
+    31.41,
+    31.61,
+    31.8
+   ],
+   "pB": 100.0,
+   "C": [
+    31.41,
+    31.61,
+    31.8
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "32",
+   "label": "Thomyapitak 2024, AC REMS",
+   "ev": "field",
+   "mech": "energy",
+   "stack": "IoT",
+   "grid": "THA",
+   "benefit": [
+    3.04,
+    4.86
+   ],
+   "burden": [
+    0.29,
+    0.48,
+    0.68
+   ],
+   "ratio_med": 8.2,
+   "A": [
+    2.63,
+    3.46,
+    4.31
+   ],
+   "pA": 100.0,
+   "B": [
+    2.63,
+    3.46,
+    4.31
+   ],
+   "pB": 100.0,
+   "C": [
+    2.63,
+    3.46,
+    4.31
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "68",
+   "label": "Kim & Braun 2017, rooftop MPC\u2020",
+   "ev": "field",
+   "mech": "energy",
+   "stack": "IoT",
+   "grid": "USA",
+   "benefit": [
+    3.18,
+    13.0
+   ],
+   "burden": [
+    0.21,
+    0.35,
+    0.49
+   ],
+   "ratio_med": 23.2,
+   "A": [
+    3.33,
+    7.72,
+    12.16
+   ],
+   "pA": 100.0,
+   "B": [
+    3.33,
+    7.72,
+    12.16
+   ],
+   "pB": 100.0,
+   "C": [
+    3.33,
+    7.72,
+    12.16
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "71",
+   "label": "Nutaro 2015, defrost on demand",
+   "ev": "lab",
+   "mech": "energy",
+   "stack": "SW",
+   "grid": "USA",
+   "benefit": [
+    3.32,
+    3.32
+   ],
+   "burden": [
+    0.09,
+    0.17,
+    0.63
+   ],
+   "ratio_med": 19.7,
+   "A": [
+    2.69,
+    3.15,
+    3.23
+   ],
+   "pA": 100.0,
+   "B": [
+    2.69,
+    3.15,
+    3.23
+   ],
+   "pB": 100.0,
+   "C": [
+    2.69,
+    3.15,
+    3.23
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "S1",
+   "label": "Maiorino 2022, ANN on/off",
+   "ev": "lab",
+   "mech": "energy",
+   "stack": "SW",
+   "grid": "ITA",
+   "benefit": [
+    1.44,
+    5.88
+   ],
+   "burden": [
+    0.07,
+    0.14,
+    0.51
+   ],
+   "ratio_med": 23.8,
+   "A": [
+    1.47,
+    3.46,
+    5.48
+   ],
+   "pA": 100.0,
+   "B": [
+    1.47,
+    3.46,
+    5.48
+   ],
+   "pB": 100.0,
+   "C": [
+    1.47,
+    3.46,
+    5.48
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "24",
+   "label": "Haffmans 2024, sensor-bias FTC",
+   "ev": "model",
+   "mech": "energy",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    1.39,
+    5.7
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.75
+   ],
+   "ratio_med": 15.7,
+   "A": [
+    1.33,
+    3.26,
+    5.23
+   ],
+   "pA": 100.0,
+   "B": [
+    1.33,
+    3.26,
+    5.23
+   ],
+   "pB": 100.0,
+   "C": [
+    1.33,
+    3.26,
+    5.23
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "13",
+   "label": "Zhou 2026, clearance pricing",
+   "ev": "field",
+   "mech": "waste",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    27.78,
+    31.74
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.75
+   ],
+   "ratio_med": 149.6,
+   "A": [
+    27.7,
+    29.48,
+    31.3
+   ],
+   "pA": 100.0,
+   "B": [
+    20.69,
+    24.99,
+    29.55
+   ],
+   "pB": 100.0,
+   "C": [
+    20.69,
+    24.99,
+    29.55
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "28",
+   "label": "Sanders 2024, dynamic pricing",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    29.12,
+    29.12
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 9.4,
+   "A": [
+    25.02,
+    26.02,
+    26.77
+   ],
+   "pA": 100.0,
+   "B": [
+    17.62,
+    21.63,
+    25.63
+   ],
+   "pB": 100.0,
+   "C": [
+    17.62,
+    21.63,
+    25.63
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "91a",
+   "label": "Chehrazi 2025, ESL only",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    1.93,
+    1.93
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 0.6,
+   "A": [
+    -2.17,
+    -1.17,
+    -0.42
+   ],
+   "pA": 0.2,
+   "B": [
+    -2.5,
+    -1.46,
+    -0.66
+   ],
+   "pB": 0.1,
+   "C": [
+    -2.5,
+    -1.46,
+    -0.66
+   ],
+   "pC": 0.1
+  },
+  {
+   "id": "91b",
+   "label": "Chehrazi 2025, ESL + inventory",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    14.28,
+    14.28
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 4.6,
+   "A": [
+    10.18,
+    11.18,
+    11.93
+   ],
+   "pA": 100.0,
+   "B": [
+    6.85,
+    9.0,
+    11.13
+   ],
+   "pB": 100.0,
+   "C": [
+    6.85,
+    9.0,
+    11.13
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "14",
+   "label": "Yin 2026, censored demand",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    48.1,
+    48.1
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.75
+   ],
+   "ratio_med": 241.2,
+   "A": [
+    47.35,
+    47.9,
+    47.99
+   ],
+   "pA": 100.0,
+   "B": [
+    34.12,
+    40.63,
+    47.1
+   ],
+   "pB": 100.0,
+   "C": [
+    34.12,
+    40.63,
+    47.1
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "7",
+   "label": "Grasmann & Musliu 2026, ML forecast",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    37.43,
+    37.43
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.75
+   ],
+   "ratio_med": 188.8,
+   "A": [
+    36.68,
+    37.23,
+    37.32
+   ],
+   "pA": 100.0,
+   "B": [
+    26.48,
+    31.56,
+    36.6
+   ],
+   "pB": 100.0,
+   "C": [
+    26.48,
+    31.56,
+    36.6
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "6",
+   "label": "Haijema 2026, expiry discount",
+   "ev": "lab",
+   "mech": "waste",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    49.91,
+    49.91
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.76
+   ],
+   "ratio_med": 249.9,
+   "A": [
+    49.15,
+    49.71,
+    49.8
+   ],
+   "pA": 100.0,
+   "B": [
+    35.4,
+    42.17,
+    48.88
+   ],
+   "pB": 100.0,
+   "C": [
+    17.43,
+    20.79,
+    24.13
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "40",
+   "label": "Scholz & Kulko 2022, dynamic pricing",
+   "ev": "sim",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    26.34,
+    74.87
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 16.1,
+   "A": [
+    25.58,
+    47.52,
+    69.3
+   ],
+   "pA": 100.0,
+   "B": [
+    20.67,
+    39.5,
+    61.55
+   ],
+   "pB": 100.0,
+   "C": [
+    8.65,
+    18.02,
+    28.96
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "8",
+   "label": "Riesenegger & H\u00fcbner 2026, markdown",
+   "ev": "sim",
+   "mech": "waste",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    110.92,
+    110.92
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.75
+   ],
+   "ratio_med": 560.4,
+   "A": [
+    110.17,
+    110.72,
+    110.81
+   ],
+   "pA": 100.0,
+   "B": [
+    79.04,
+    94.06,
+    108.98
+   ],
+   "pB": 100.0,
+   "C": [
+    39.09,
+    46.54,
+    53.95
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "64",
+   "label": "Moustafa 2018, dynamic pricing",
+   "ev": "sim",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    69.32,
+    69.32
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 22.4,
+   "A": [
+    65.22,
+    66.22,
+    66.97
+   ],
+   "pA": 100.0,
+   "B": [
+    46.43,
+    55.81,
+    65.15
+   ],
+   "pB": 100.0,
+   "C": [
+    21.42,
+    26.12,
+    30.82
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "11",
+   "label": "Soundaryan 2026, e-cart markdown",
+   "ev": "sim",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    48.53,
+    48.53
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 15.6,
+   "A": [
+    44.43,
+    45.43,
+    46.18
+   ],
+   "pA": 100.0,
+   "B": [
+    31.56,
+    38.14,
+    44.7
+   ],
+   "pB": 100.0,
+   "C": [
+    13.98,
+    17.34,
+    20.7
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "31",
+   "label": "Li 2024, vegetable pricing",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "ESL",
+   "grid": "GLOBAL",
+   "benefit": [
+    19.12,
+    19.12
+   ],
+   "burden": [
+    2.35,
+    3.1,
+    4.1
+   ],
+   "ratio_med": 6.2,
+   "A": [
+    15.02,
+    16.02,
+    16.77
+   ],
+   "pA": 100.0,
+   "B": [
+    10.38,
+    13.12,
+    15.85
+   ],
+   "pB": 100.0,
+   "C": [
+    10.38,
+    13.12,
+    15.85
+   ],
+   "pC": 100.0
+  },
+  {
+   "id": "20",
+   "label": "Turazza 2025, federated forecasting",
+   "ev": "model",
+   "mech": "waste",
+   "stack": "SW",
+   "grid": "GLOBAL",
+   "benefit": [
+    6.93,
+    6.93
+   ],
+   "burden": [
+    0.11,
+    0.2,
+    0.76
+   ],
+   "ratio_med": 35.0,
+   "A": [
+    6.17,
+    6.73,
+    6.82
+   ],
+   "pA": 100.0,
+   "B": [
+    4.65,
+    5.61,
+    6.61
+   ],
+   "pB": 100.0,
+   "C": [
+    4.65,
+    5.61,
+    6.61
+   ],
+   "pC": 100.0
+  }
+ ],
+ "allow": [
+  {
+   "id": "120",
+   "label": "Nikolicic 2021, RFID dairy",
+   "benefit": 10.18,
+   "unit": "RFID label 9.3-26.6 g CO2e (Chen et al. 2026)",
+   "max_units_million": [
+    0.38,
+    1.09
+   ]
+  },
+  {
+   "id": "99",
+   "label": "Kabadurmus 2023, smart packaging",
+   "benefit": 37.43,
+   "unit": "extra 0.06 kg CO2e per pack (+59.7% on 0.1 kg; Stramarkou et al. 2022)",
+   "max_units_million": [
+    6.27,
+    6.27
+   ]
+  }
+ ],
+ "waste_claims_n": 12,
+ "waste_claims_sum": 514.0,
+ "waste_ceiling": 138.6,
+ "thresholds_pct": {
+  "SW": 0.14,
+  "IoT": 0.33,
+  "ESL": 2.16
+ }
+}
