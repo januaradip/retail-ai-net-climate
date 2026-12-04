@@ -1,0 +1,70 @@
+{
+ "gpu": "Tesla T4",
+ "task": "YOLO11n (COCO, person only) + ByteTrack, same video as MaixCAM 2",
+ "detector": "yolo11n.pt",
+ "imgsz": [
+  480,
+  640
+ ],
+ "conf": 0.5,
+ "iou": 0.45,
+ "fp16": true,
+ "tracker_cfg": {
+  "tracker_type": "bytetrack",
+  "track_high_thresh": 0.5,
+  "track_low_thresh": 0.1,
+  "new_track_thresh": 0.6,
+  "track_buffer": 60,
+  "match_thresh": 0.8,
+  "fuse_score": true
+ },
+ "video": "/content/drive/MyDrive/CARR/maixcam/carr_cs1_test_15fps.mp4",
+ "n_frames": 2893,
+ "fps": 15,
+ "idle_W": 29.13,
+ "note": "GPU board power only (NVML); host CPU/RAM not included; frames pre-decoded",
+ "rt1": {
+  "mode": "rt1",
+  "streams": 1,
+  "ticks": 2694,
+  "seconds": 180.00089263916016,
+  "late_ticks": 0,
+  "achieved_fps_per_stream": 14.966592445741604,
+  "dets_per_frame": 0.920935412026726,
+  "mean_W": 30.52,
+  "p95_W": 31.65,
+  "net_W": 1.39,
+  "util_pct": 7.8,
+  "kWh_per_year_continuous": 267.4,
+  "kgCO2e_per_year_IDN": 181.9,
+  "kgCO2e_per_stream_year_IDN": 181.9
+ },
+ "rt8": {
+  "mode": "rt8",
+  "streams": 8,
+  "ticks": 1244,
+  "seconds": 180.09575486183167,
+  "late_ticks": 1244,
+  "achieved_fps_per_stream": 6.907436552040824,
+  "dets_per_frame": 0.9293609324758842,
+  "mean_W": 33.12,
+  "p95_W": 34.02,
+  "net_W": 3.99,
+  "util_pct": 28.1,
+  "kWh_per_year_continuous": 290.1,
+  "kgCO2e_per_year_IDN": 197.4,
+  "kgCO2e_per_stream_year_IDN": 24.7
+ },
+ "max": {
+  "mode": "max",
+  "frames": 4613,
+  "seconds": 90.01125979423523,
+  "fps": 51.24914383539647,
+  "dets_per_frame": 0.9152395404292217,
+  "mean_W": 33.71,
+  "p95_W": 34.42,
+  "net_W": 4.57,
+  "util_pct": 26.1
+ },
+ "energy_per_frame_J": 0.658
+}
