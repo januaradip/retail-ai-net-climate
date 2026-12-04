@@ -1,0 +1,174 @@
+{
+ "gpu": "Tesla T4",
+ "flow_device": "CPU",
+ "components": {
+  "detector": {
+   "model": "GSW-YOLO",
+   "weights": "/content/drive/MyDrive/CARR/runs/gsw/G01_GSW-YOLO_CS1/train/weights/best.pt",
+   "imgsz": 640,
+   "conf": 0.1,
+   "nms_iou": 0.7,
+   "fp16": true,
+   "every_frame": true
+  },
+  "tracker": {
+   "model": "CMA-StrongSORT + BYTE",
+   "code": "carr_track.tracker.CMAStrongSORT",
+   "cfg": {
+    "DET_MIN": 0.1,
+    "HIGH": 0.5,
+    "TAU": 0.6,
+    "BETA": 0.9,
+    "MC_LAMBDA": 0.98,
+    "MAX_COS": 0.2,
+    "MAX_IOU_DIST": 0.7,
+    "MAX_AGE": 30,
+    "N_INIT": 3,
+    "EMA": 0.9
+   },
+   "reid": "OSNet-x1.0 Market-1501 (boxmot 25.0.0)",
+   "reid_weights": "unduhan model zoo boxmot"
+  },
+  "flow": {
+   "model": "Farneback",
+   "device": "CPU",
+   "opencv": "4.14.0",
+   "note": "opencv_cuda_t4.tar.gz: tidak bisa dipakai di Colab ini (ImportError: libopencv_cudafeatures2d.so.414: cannot open shared object file: No such file or directory)",
+   "crop": [
+    256,
+    128
+   ]
+  },
+  "motion": {
+   "features": "SDMD 3x3 (99, GPU) + trajectories (67, CPU)",
+   "code": "carr_motion.motion / round3 / pilot"
+  },
+  "pose": {
+   "model": "yolov8n-pose.pt",
+   "every": 4,
+   "crop": [
+    256,
+    128
+   ],
+   "features": "hand (24) + coarse facing (4)",
+   "code": "carr_motion.e18"
+  },
+  "head": {
+   "model": "H2 MIL + presence (E12 V1)",
+   "weights": "CARR_H2_model.zip/h2_seed0.pt",
+   "golden_max_abs_diff": 1.4901161193847656e-07,
+   "decision_every_frames": 32,
+   "windows_per_decision": 8,
+   "win": 64,
+   "code": "carr_motion.e12"
+  }
+ },
+ "video": {
+  "split": "CS1",
+  "videos": [
+   "V0053",
+   "V0054",
+   "V0055",
+   "V0056",
+   "V0057",
+   "V0058",
+   "V0059",
+   "V0060",
+   "V0061",
+   "V0062",
+   "V0063"
+  ],
+  "frames": 2893,
+  "seconds": 192.9,
+  "fps_video": 15,
+  "frame_index_step_median": 1.0,
+  "frame_shape_original": [
+   720,
+   1280,
+   3
+  ],
+  "processing_width": 640,
+  "jpeg_MB": 181.6
+ },
+ "fps_video": 15,
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "opencv": "4.14.0",
+  "ultralytics": "8.4.183"
+ },
+ "idle_W": 27.93,
+ "repeat": 3,
+ "rt1": {
+  "mode": "rt1",
+  "frames": 2317,
+  "seconds": 180.1,
+  "fps": 12.87,
+  "late_frames": 1274,
+  "ms_per_frame": {
+   "decode": 4.329,
+   "detect": 17.534,
+   "reid": 19.942,
+   "track": 0.564,
+   "pose": 3.232,
+   "handface": 0.116,
+   "flow": 14.025,
+   "sdmd": 1.686,
+   "traj": 12.387,
+   "mil": 0.205
+  },
+  "ms_per_frame_total": 74.02,
+  "tracks_per_frame": 0.972,
+  "pose_crops_per_frame": 0.297,
+  "flow_crops_per_frame": 1.163,
+  "h2_decisions": 47,
+  "mean_W": 30.97,
+  "p95_W": 35.34,
+  "net_W": 3.04,
+  "util_pct": 26.9,
+  "temp_C_max": 47,
+  "realtime_ok": false
+ },
+ "max": {
+  "mode": "max",
+  "frames": 1198,
+  "seconds": 90.1,
+  "fps": 13.3,
+  "late_frames": 0,
+  "ms_per_frame": {
+   "decode": 4.36,
+   "detect": 17.505,
+   "reid": 20.634,
+   "track": 0.581,
+   "pose": 3.38,
+   "handface": 0.123,
+   "flow": 14.642,
+   "sdmd": 1.705,
+   "traj": 12.027,
+   "mil": 0.199
+  },
+  "ms_per_frame_total": 75.16,
+  "tracks_per_frame": 0.969,
+  "pose_crops_per_frame": 0.316,
+  "flow_crops_per_frame": 1.237,
+  "h2_decisions": 24,
+  "mean_W": 31.16,
+  "p95_W": 35.32,
+  "net_W": 3.23,
+  "util_pct": 28.0,
+  "temp_C_max": 47
+ },
+ "energy_per_frame_J": 2.343,
+ "ms_per_frame": {
+  "decode": 4.36,
+  "detect": 17.505,
+  "reid": 20.634,
+  "track": 0.581,
+  "pose": 3.38,
+  "handface": 0.123,
+  "flow": 14.642,
+  "sdmd": 1.705,
+  "traj": 12.027,
+  "mil": 0.199
+ }
+}
