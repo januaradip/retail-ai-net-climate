@@ -1,0 +1,9 @@
+device,task,mode,power_W_mean,power_W_sd,fps,energy_per_frame_J,n_runs,source
+MaixCAM 2 (AX630C),YOLO11n 640x480 + ByteTrack,idle_home_menu,1.358,,,,1,FNB48P Wh difference (edge_power_log.csv)
+MaixCAM 2 (AX630C),YOLO11n 640x480 + ByteTrack,realtime_15fps,1.667,,15.00,0.111,1,FNB48P Wh difference (edge_power_log.csv)
+MaixCAM 2 (AX630C),YOLO11n 640x480 + ByteTrack,max,1.931,,45.18,0.043,1,FNB48P Wh difference (edge_power_log.csv)
+Tesla T4 (board only),YOLO11n 640x480 FP16 + ByteTrack,idle,30.81,1.46,,,3,NVML 0.1 s (t4/yolo11n_runs)
+Tesla T4 (board only),YOLO11n 640x480 FP16 + ByteTrack,realtime_15fps_1stream,31.59,0.92,14.96,2.106,3,NVML 0.1 s (t4/yolo11n_runs)
+Tesla T4 (board only),YOLO11n 640x480 FP16 + ByteTrack,realtime_8streams (not sustained; 6.4 fps per stream),33.47,0.31,6.43,,3,NVML 0.1 s (t4/yolo11n_runs)
+Tesla T4 (board only),YOLO11n 640x480 FP16 + ByteTrack,max,33.74,0.30,50.40,0.67,3,NVML 0.1 s (t4/yolo11n_runs)
+Tesla T4 (board only),Full CARR pipeline (GSW-YOLO + CMA-StrongSORT/OSNet + flow + pose + H2),max,31.1,,13.3,2.33,3,gpu_power runs 29 Nov
