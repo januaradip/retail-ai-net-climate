@@ -1,0 +1,22 @@
+id,label,lo,hi,ev,mech,path,note,mid
+33,"Saengsikhiao et al. (2024), chiller REMS",32.09,32.09,field,energy,E1,,32.09
+32,"Thomyapitak et al. (2024), AC REMS",3.04,4.86,field,energy,E1,,3.95
+68,"Kim and Braun (2017), rooftop-unit MPC†",3.18,13.0,field,energy,E2,general retail; HVAC share 15-25%,8.09
+71,"Nutaro et al. (2015), defrost on demand",3.32,3.32,lab,energy,E1,theoretical potential,3.32
+S1,"Maiorino et al. (2022), ANN on/off",1.44,5.88,lab,energy,E2,,3.66
+24,"Haffmans et al. (2024), sensor-bias FTC",1.39,5.7,model,energy,E2,,3.545
+13,"Zhou et al. (2026), clearance pricing",27.78,31.74,field,waste,W1,,29.76
+28,"Sanders (2024), dynamic pricing",29.12,29.12,model,waste,W1,bread only; upper bound,29.12
+91,"Chehrazi et al. (2025), ESL / +info",1.93,14.28,model,waste,W1,,8.105
+14,"Yin et al. (2026), censored demand",48.1,48.1,model,waste,W1,pp to relative,48.1
+7,"Grasmann and Musliu (2026), ML forecast",37.43,37.43,model,waste,W1,,37.43
+6,"Haijema et al. (2026), expiry discount",49.91,49.91,lab,waste,W1,,49.91
+40,"Scholz and Kulko (2022), dynamic pricing",26.34,74.87,sim,waste,W1,,50.605
+8,"Riesenegger and Hübner (2026), markdown",110.92,110.92,sim,waste,W1,'up to'; upper bound,110.92
+64,"Moustafa et al. (2018), dynamic pricing",69.32,69.32,sim,waste,W1,,69.32
+11,"Soundaryan et al. (2026), e-cart markdown",48.53,48.53,sim,waste,W1,low reporting quality,48.53
+31,"Li et al. (2024), vegetable pricing",19.12,19.12,model,waste,W1,fruit/veg factor,19.12
+120,"Nikolicic et al. (2021), RFID dairy",10.18,10.18,model,waste,W1,deli/dairy factor,10.18
+99,"Kabadurmus et al. (2023), smart packaging",37.43,37.43,sim,waste,W1,,37.43
+20,"Turazza et al. (2025), federated FL",6.93,6.93,model,waste,W1,,6.93
+90,"Kandula et al. (2025), box sizing",70.0,70.0,model,packaging,per FC,"fulfilment centre, not shown in Fig.",70.0

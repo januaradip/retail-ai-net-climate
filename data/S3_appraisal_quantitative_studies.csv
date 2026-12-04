@@ -1,0 +1,28 @@
+study,evidence_level,Real-world input data,Environmental effect measured in the field,Absolute quantity reported,Whole-store or multi-category scope,Technology footprint counted,Rebound considered,Full text assessed
+"Chehrazi et al., 2025",Model (real data),yes,no,no,yes,no,no,yes
+"Chung, 2019",Simulation,no,no,no,yes,no,partly,yes
+"Grasmann and Musliu, 2026b",Model (real data),yes,no,no,yes,partly,no,yes
+"Haffmans et al., 2024",Model (real data),yes,no,no,yes,no,no,yes
+"Haijema et al., 2026",Lab/theory,no,no,no,yes,no,no,yes
+"Kabadurmus et al., 2023",Simulation,no,no,no,yes,no,no,yes
+"Kandula et al., 2025",Model (real data),yes,no,yes,yes,partly,no,yes
+"Kim and Braun, 2017",Field,yes,yes,no,yes,no,no,yes
+"Kujawski et al., 2026",Simulation,no,no,partly,yes,no,no,yes
+"Li et al., 2024",Model (real data),yes,no,no,no,no,no,yes
+"Li et al., 2026",Field,yes,yes,yes,no,no,no,yes
+"Maiorino et al., 2022",Lab/theory,no,no,yes,no,no,no,yes
+"Morid Zadeh et al., 2024",Simulation,no,no,no,yes,no,no,no
+"Moustafa et al., 2018",Simulation,no,no,no,yes,no,no,yes
+"Nikolicic et al., 2021",Model (real data),yes,no,no,no,no,no,yes
+"Nutaro et al., 2015",Lab/theory,no,no,yes,no,no,no,no
+"Özbilge et al., 2024",Lab/theory,no,no,no,yes,no,no,yes
+"Pilarski et al., 2023",Simulation,no,no,no,yes,no,no,yes
+"Riesenegger and Hübner, 2026",Simulation,no,no,no,yes,no,partly,yes
+"Saengsikhiao et al., 2024",Field,yes,yes,yes,yes,no,no,yes
+"Sanders, 2024",Model (real data),yes,no,no,no,no,no,yes
+"Scholz and Kulko, 2022",Simulation,no,no,no,yes,no,no,yes
+"Soundaryan et al., 2026",Simulation,no,no,no,yes,no,no,yes
+"Thomyapitak et al., 2024",Field,yes,yes,yes,yes,no,no,yes
+"Turazza et al., 2025",Model (real data),yes,no,no,yes,partly,no,yes
+"Yin et al., 2026",Model (real data),yes,no,no,yes,partly,no,yes
+"Zhou et al., 2026",Field,yes,yes,partly,yes,no,no,yes

@@ -1,0 +1,74 @@
+id,full_text,note
+S1,True,daily kWh per cabinet reported (1.9-2.2 kWh/day); controller footprint not counted
+33,True,kWh/day before-after per AHU; system power monitoring only; no device footprint
+32,True,kWh/day savings per store; PLC/IoT power not counted
+90,True,"1,960 t CO2e/yr and 2,080 t paper/yr over 28 FCs are company estimates (line-haul km x 140 g/km), not measured; no compute footprint; constant orders assumed"
+106,True,only MAPE; no kWh/CO2
+80,True,proof of concept
+96,True,
+163,True,"RFID tag reuse cost analysis, hypothetical; economic only"
+174,True,"e-waste regression, secondary data"
+156,True,"LoRa IoT water meter 5.7-6.4 kg CO2e, CML-IA; use-phase boundary inconsistent"
+4,True,worked example 15.2->11.3 kg CO2e basket; % headline; GPU 14 min no energy
+162,True,"ESP8266 node 2.29-2.50 kg CO2/yr normal mode (7.0-7.7 kWh/yr), US EF 0.325; use phase only; unit inconsistencies"
+97,True,company-reported figures only (e.g. Sainsbury 13% FW); IoT footprint not counted
+129,True,price-presentation app; simulated food loss rate only
+77,True,"mentions LCA only as background; GPU named, no energy"
+139,True,"power of controlled devices modelled, % cost; no compute footprint"
+19,True,no environmental quantity
+34,True,no environmental quantity
+55,True,no environmental quantity
+76,True,no environmental quantity
+82,True,no environmental quantity
+83,True,"T4 GPU 2.055 h training reported, energy not computed"
+89,True,computational cost mentioned qualitatively
+144,True,"IoT PV cooling LCA, ReCiPe 2016/ecoinvent, ~68.6 kg CO2e/m2.yr electronics; sensitivity (IoT lifetime)"
+146,True,ML cloud carbon measurement model; measured electricity x 0.273 kg/kWh
+147,True,review/framework of IoT LCAs; cites e.g. LoRa 16.26 kg CO2e/yr
+148,True,"LoRa WSN simulated, per-node Wh x EF; tiny emissions"
+173,True,"low-power ESL design, no energy/CO2 quantity"
+22,True,expiry-discount algorithms; no env quantity
+79,True,footprint only as motivation
+84,True,no env quantity
+87,True,recommender; no env quantity
+95,True,"A100 training <12 s reported, no energy"
+122,True,"system energy consumption modelled, no absolute kWh"
+123,True,FIFO/FEFO decision support; no env quantity
+131,True,no env quantity in text
+158,True,energy/carbon of computing systems with PUE; measurement methodology
+165,True,1.58-bit LLM edge; operational+embodied; 445 g/kWh global factor
+171,True,small LM CPU/Azure measured energy per token; regional EF
+134,True,network delay impact on cost; no env quantity
+116,True,gamified food-waste app; no quantity
+78,True,"RipeTrack; hardware named, no energy"
+140,True,"carbon footprint as shopper information, not measured"
+152,True,graph-ML to predict IoT LCA results; no climate numbers reported in text
+169,True,review of packaging LCAs; no own quantification
+98,True,AI forecasting platform design; no env quantity
+172,True,review/LCA framework for IoT in buildings; building automation 2-5 kWh/m2.yr cited
+47,True,digital CE for supermarket food waste; cites global figures only
+126,True,IoT adoption barriers; device life cycle mentioned qualitatively
+23,True,BEE heat-based sensing; no env quantity
+170,True,EcoLearn FL carbon optimisation; operational carbon via grid intensity; % reductions
+159,True,LCA of IoT smoke detector (Germany/China boundary); embodied + use; sensitivity on materials
+166,True,CO2-Meter edge LLM; measured SmartPower3; embodied SoC/PCB/DRAM 1.07-8.6 kg; MAPE 10-18%
+1,False,Springer chapter paywalled; preview pages only; no author copy found
+15,False,Springer chapter paywalled; preview only; no author copy found
+72,False,Springer chapter paywalled; preview only; no author copy found
+36,True,waste cut ~70% and US$ only (e.g. 902k USD potatoes baseline); no mass; no compute footprint; non-convertible confirmed
+56,True,no env quantities; edge/cloud energy not counted
+141,True,SWISE e-sticker cradle-to-grave LCA; FU 1000 units; CML2016/ecoinvent 3.11; 1.24-3.05 kg CO2e; LCOE sensitivity only
+164,proxy,per 1M antennas; GWP reported only in figures; method unnamed; CRC chapter itself not accessible
+155,False,"IOS/SAGE paywalled; no repository file (air.unipr.it record has none); abstract: primary data on components, ReCiPe midpoint"
+167,True,systematic synthesis of food-packaging LCAs; discusses FU choice; no own quantification; smart packaging section
+57,False,publisher site (ijcse.com) dead links; abstract/PDF pages return journal homepage
+51,True,"GPU named, no energy"
+125,True,"waste in unitless products (1,488 vs 9,828); replenishments 1,396 vs 2,030; IoT assumed"
+127,partial,"ML baseline M&V; e.g. store 3 saving 134,970 kWh/yr; point estimates, CV-RMSE only"
+132,False,AIS eLibrary members-only PDF; abstract only
+29,False,IIR Fridoc paywall (EUR 20 public / free for IIR members); no author copy found
+71,False,IIR Fridoc paywall (EUR 20 public / free for IIR members); no author copy found
+44,True,"SSRN author version uploaded by user: DRL pricing simulation, profit only; no environmental quantity, no footprint, no rebound"
+107,True,Springer chapter uploaded by user: ARENA simulation of lateral inventory sharing (3 online grocers); food waste and delivery distance shown in figures only; notes waste-distance trade-off between policies; no footprint
+110,True,IIR paper uploaded by user: fault detection on real Danish supermarket data; no environmental quantity; no footprint
+61,True,"IIR revised manuscript uploaded by user: NB-IoT quality indexes, Seville supermarket cabinet demo; no waste or energy quantity; no footprint of devices"
