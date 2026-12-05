@@ -2,7 +2,7 @@
 
 Supporting data and code for the systematic review
 
-> Putra, J. A., Suciati, N., Fatichah, C. *Do AI and digital technologies in food retail deliver net climate benefits? A systematic review of claimed savings, embodied burdens and rebound effects.* Submitted to *Sustainable Production and Consumption*.
+> Putra, J. A., Ahmad, J. S. M., Suciati, N., Fatichah, C. *Do AI and digital technologies in food retail deliver net climate benefits? A systematic review of claimed savings, embodied burdens and rebound effects.* Submitted to *Sustainable Production and Consumption*.
 
 Protocol (registered on OSF): https://doi.org/10.17605/OSF.IO/NU2T9
 
@@ -12,9 +12,9 @@ Protocol (registered on OSF): https://doi.org/10.17605/OSF.IO/NU2T9
 | File | Content |
 |---|---|
 | `S1_search_strings.md` | Verbatim search strings for Scopus, Web of Science and IEEE Xplore (searches run 27–28 November 2026). |
-| `screening_log.csv` | All 668 deduplicated records with title/abstract and full-text decisions. `tiab_decision`: Include / Uncertain / Exclude; `fulltext_decision`: Include or the exclusion code (E2–E4, household, material; see Table 3 of the article). |
+| `screening_log.csv` | All 668 deduplicated records with title/abstract and full-text decisions. `tiab_decision`: Include / Uncertain / Exclude; `fulltext_decision`: Include or the exclusion code (X1 setting, X2 intervention, X3 outcome, X5 device not used in retail; see Table 3 of the article). |
 | `S2_extraction.csv` | Extraction table for all 149 included studies (116 strand A benefit studies; 33 strand B burden studies, cluster "Burden (B)"): technology cluster, evidence level, own environmental figure, technology footprint, rebound, full-text access, membership of the quantitative set and, for the quantitative set, the country of origin of field or retailer data (`data_origin`). |
-| `S3_appraisal_quantitative_studies.csv` | Appraisal codes for the 27 quantitative benefit studies (yes / partly / no). |
+| `S3_appraisal_quantitative_studies.csv` | Appraisal codes for the 27 quantitative benefit studies (yes / partly / no), after adjudication of the double extraction. Scope is coded yes only when the study itself covers a whole store or a store network. |
 | `S4_appraisal_lifecycle_studies.csv` | ISO 14040/44 reporting elements for the 15 strand B life-cycle studies (yes / partly / no / not reported). |
 | `S5_harmonisation.csv` | Harmonised benefit of each store-level estimate in t CO₂e per store-year for the archetype store (low, high, mid), with evidence level, mechanism and conversion path. |
 | `quantitative_set_fulltext_notes.csv` | Full-text check of the quantitative set: whether the full text was read and what was found on the reported figure, device footprint and baseline. |
@@ -30,15 +30,26 @@ Blind re-screening of a stratified 20% sample by a second reviewer and adjudicat
 
 Agreement: title/abstract 93% (Cohen's κ = 0.83 for forwarding to full text; κ = 0.75 across include/uncertain/exclude), full text 94% (κ = 0.80), extraction fields 88%. Reviewer notes are kept in the original language (Indonesian).
 
+### `double_extraction/`
+Independent second extraction of the 27 quantitative studies by a co-author (J.S.M.A.), blind to the first author's codes, and adjudication of all disagreements by the corresponding author (N.S.).
+
+| File | Content |
+|---|---|
+| `second_extractor_JSMA.xlsx` | The second extractor's workbook (instructions, extraction sheet, codebook); notes in Indonesian. |
+| `first_extractor_S2_quantitative.csv`, `first_extractor_S3.csv` | The first author's codes for the 27 studies before adjudication. |
+| `compare_double_extraction.py` | Agreement per field (percent agreement, Cohen's κ, PABAK) between the two extractors; run inside `double_extraction/` as `python compare_double_extraction.py second_extractor_JSMA.xlsx`. |
+| `agreement_summary.csv` | Agreement before adjudication (294 paired codes in 12 fields; 84% overall). |
+| `Adjudikasi_ekstraksi_ganda.xlsx` | The 46 disagreements with both codes, the proposed resolution, its reason and the adjudicator's final decision (Indonesian). |
+
 ### `code/`
 Python 3 (numpy, pandas, matplotlib). Run the scripts from inside `code/` in this order:
 
 | Script | Output |
 |---|---|
-| `netbenefit.py` | Monte Carlo net-benefit model (100,000 draws, seed 42): stack burdens, break-even reductions, margins of safety and scenarios A–C → `netbenefit_results.json`, `netbenefit_results.csv` |
-| `sensitivity.py` | One-at-a-time and compound robustness tests of the net-benefit map, including alternative food-waste emission factors → `sensitivity_results.json` |
+| `netbenefit.py` | Monte Carlo net-benefit model (100,000 draws, seed 42): stack burdens, break-even reductions, margins of safety and scenarios A–C (base case C: sell-more substitution share s ~ U(0.5, 1) for markdown and pricing, rebound 0–30% and evidence deflator) → `netbenefit_results.json`, `netbenefit_results.csv` |
+| `sensitivity.py` | One-at-a-time and compound robustness tests of the net-benefit map, including alternative food-waste emission factors, s = 1 and s = 0.25, and a cloud/SaaS and data layer of 0.5–5 MWh per store-year → `sensitivity_results.json` |
 | `robustness2.py` | Alternative probability thresholds, share of each claim that must be realised, wider evidence deflator, set without conference papers → `robustness2_results.json` |
-| `substitution.py` | Sell-more substitution test: markdown and pricing benefits credited only for the share of sold food that replaces other purchases → `substitution_results.json` |
+| `substitution.py` | Classification of the 19 estimates under alternative substitution shares (s = 1, U(0.5, 1), 0.5, 0.25, U(0, 1)) → `substitution_results.json` |
 | `fig1_framework.py` | Fig. 1 (conceptual framework) |
 | `fig23.py` | Fig. 2 (PRISMA flow) and Supplementary Fig. S1 (included studies) |
 | `fig_gapmap.py` | Fig. 3 (evidence gap map); reads `../data/S2_extraction.csv` |
