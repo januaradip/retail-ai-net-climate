@@ -1,0 +1,13 @@
+field,n,agreement,kappa,pabak
+Klaster teknologi,27,0.889,0.849,0.778
+Level bukti,24,0.833,0.768,0.667
+Footprint teknologi,24,0.917,0.625,0.833
+Rebound,24,0.917,0.0,0.833
+Negara asal data,24,0.792,0.716,0.583
+A1 Data input dunia nyata,24,1.0,1.0,1.0
+A2 Efek lingkungan diukur di lapangan,24,1.0,1.0,1.0
+A3 Kuantitas absolut dilaporkan,24,0.708,0.44,0.417
+A4 Lingkup seluruh toko/multi-kategori,24,0.333,0.005,-0.333
+A5 Footprint teknologi dihitung,24,0.833,0.0,0.667
+A6 Rebound dipertimbangkan,24,0.917,0.0,0.833
+A7 Dinilai dari full text,27,0.963,0.78,0.926
