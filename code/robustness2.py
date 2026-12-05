@@ -29,9 +29,11 @@ for hi, lo in ((90, 10), (80, 20), (95, 5)):
 rng = np.random.default_rng(42)
 uni = lambda a, b: rng.uniform(a, b, N)
 RHO = uni(0.0, 0.30)
+SUB = np.random.default_rng(43).uniform(0.5, 1.0, N)   # sell-more substitution share (base case)
 real, wide, noconf = [], [], []
 for sid, lab, lo, hi, ev, mech, kind, g in nb.S:
     ben = uni(lo, hi) if hi > lo else np.full(N, lo)
+    if sid in nb.SELL_MORE: ben = ben * SUB
     bur = nb.stack(kind, nb.GRID[g])
     rb = (1 - RHO) if mech == 'waste' else 1.0
     nonemp = ev == 'sim' or (ev == 'lab' and mech == 'waste')

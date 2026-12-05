@@ -10,7 +10,12 @@ GRID = dict(THA=0.55473, USA=0.38378, DEU=0.33638, ITA=0.2814, AUT=0.10348, IDN=
 # --- archetype and ESL (main text) ---
 W = tri(43.6, 87.2, 130.8); EF = tri(1.0, 1.59, 2.5)            # t fresh waste; kg CO2e/kg
 B_esl = rng.lognormal(np.log(3.1), 0.17, N)                       # t CO2e/yr, Larochelle et al. (2026)
-rstar = B_esl / (W * EF)
+# sell-more substitution share (base case): markdown and dynamic pricing avoid waste by selling more, and the food
+# sold displaces production only to the extent that it replaces another purchase; s ~ U(0.5, 1), s = 1 as upper bound
+SELL_MORE = {'13', '28', '91a', '91b', '6', '40', '8', '64', '11', '31'}
+SUB = np.random.default_rng(43).uniform(0.5, 1.0, N)
+rstar1 = B_esl / (W * EF)            # waste cut needed if the food sold displaced production in full (s = 1)
+rstar = B_esl / (W * EF * SUB)       # ESL-enabled pricing is a sell-more mechanism: base case
 # --- technology stacks (t CO2e per store-year) ---
 def stack(kind, grid):
     if kind == 'ESL':
@@ -63,18 +68,20 @@ for sid, lab, lo, hi, ev, mech, kind, g in S:
     ben = uni(lo, hi) if hi > lo else np.full(N, lo)
     bur = stack(kind, GRID[g])
     nb_a = ben - bur
+    sub = SUB if sid in SELL_MORE else 1.0
+    ben = ben * sub
     rb = (1 - RHO) if mech == 'waste' else 1.0
     nb_b = ben * rb - bur
     d = DEFL['sim'] if (ev == 'sim' or (ev == 'lab' and mech == 'waste')) else 1.0   # non-empirical waste estimates shrunk to the field level
     nb_c = ben * d * rb - bur
     q = lambda x: [round(float(np.percentile(x, p)), 2) for p in (5, 50, 95)]
-    rows.append(dict(id=sid, label=lab, ev=ev, mech=mech, stack=kind, grid=g, benefit=[lo, hi], burden=q(bur),
+    rows.append(dict(id=sid, label=lab, ev=ev, mech=mech, sell_more=sid in SELL_MORE, stack=kind, grid=g, benefit=[lo, hi], burden=q(bur),
                      ratio_med=round(float(np.median(ben / bur)), 1),
                      A=q(nb_a), pA=round(float((nb_a > 0).mean()) * 100, 1),
                      B=q(nb_b), pB=round(float((nb_b > 0).mean()) * 100, 1),
                      C=q(nb_c), pC=round(float((nb_c > 0).mean()) * 100, 1)))
 allow = [dict(id=i, label=l, benefit=b, unit=u, max_units_million=[round(b / x[1] / 1e6, 2), round(b / x[0] / 1e6, 2)]) for i, l, b, u, x in ALLOW]
-out = dict(rstar=[round(float(np.percentile(rstar, p)) * 100, 2) for p in (5, 50, 95)], sim_median_t=round(sim_med, 1), field_t=round(field_w, 2),
+out = dict(rstar=[round(float(np.percentile(rstar, p)) * 100, 2) for p in (5, 50, 95)], rstar_s1=[round(float(np.percentile(rstar1, p)) * 100, 2) for p in (5, 50, 95)], sim_median_t=round(sim_med, 1), field_t=round(field_w, 2),
            model_median_t=round(model_med, 2), deflator_sim=round(DEFL['sim'], 3), pct=dict(sim=round(pct(sim_med), 1), model=round(pct(model_med), 1), field=round(pct(field_w), 1), lab=[round(pct((a + b) / 2), 1) for a, b in lab_w]), n=dict(sim=len(sim_w), model=len(model_w), lab=len(lab_w)),
            rows=rows, allow=allow)
 json.dump(out, open('netbenefit_results.json', 'w'), indent=1)
@@ -88,7 +95,7 @@ if __name__ == '__main__':
     for a in allow: print(a)
 # --- additivity check and stack break-even thresholds ---
 waste_mids = [(r['benefit'][0] + r['benefit'][1]) / 2 for r in rows if r['mech'] == 'waste' and r['id'] != '91a']
-thr = {k: round(float(np.median(stack(k, GRID['GLOBAL' if k != 'IoT' else 'THA']) / (W * EF))) * 100, 2) for k in ('SW', 'IoT', 'ESL')}
+thr = {k: round(float(np.median(stack(k, GRID['GLOBAL' if k != 'IoT' else 'THA']) / (W * EF * (SUB if k == 'ESL' else 1.0)))) * 100, 2) for k in ('SW', 'IoT', 'ESL')}
 out.update(waste_claims_n=len(waste_mids), waste_claims_sum=round(sum(waste_mids), 1), waste_ceiling=round(FULL, 1), thresholds_pct=thr)
 json.dump(out, open('netbenefit_results.json', 'w'), indent=1)
 if __name__ == '__main__':

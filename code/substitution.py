@@ -6,8 +6,8 @@ extent that it replaces a purchase that would otherwise have been made. The subs
 import json, numpy as np
 import netbenefit as nbm
 rng = np.random.default_rng(7); N = nbm.N
-SELL_MORE = {'13', '28', '91a', '91b', '6', '40', '8', '64', '11', '31'}
-CASES = {'s ~ U(0.5, 1)': lambda: rng.uniform(0.5, 1.0, N), 's = 0.5': lambda: np.full(N, 0.5),
+SELL_MORE = nbm.SELL_MORE
+CASES = {'s = 1 (attributional upper bound)': lambda: np.full(N, 1.0), 's ~ U(0.5, 1) (base case)': lambda: rng.uniform(0.5, 1.0, N), 's = 0.5': lambda: np.full(N, 0.5),
          's = 0.25': lambda: np.full(N, 0.25), 's ~ U(0, 1)': lambda: rng.uniform(0.0, 1.0, N)}
 res = {}
 for name, fs in CASES.items():

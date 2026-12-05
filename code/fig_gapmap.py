@@ -17,17 +17,17 @@ for k, _ in order:
               (s.technology_footprint == "Mentioned").sum(), 0, 0])
 M = np.array(M); tot = M.sum(0)
 share = M / M[:, :1]
-fig, ax = plt.subplots(figsize=(7.2, 3.3))
+fig, ax = plt.subplots(figsize=(7.2, 4.0))
 show = share.copy(); show[:, 0] = np.nan
 ax.imshow(show, cmap="Greens", vmin=0, vmax=0.7, aspect="auto")
 for i in range(M.shape[0]):
     for j in range(M.shape[1]):
-        ax.text(j, i, str(M[i, j]), ha="center", va="center", fontsize=8, color="black" if (j == 0 or share[i, j] < 0.45) else "white", fontweight="bold" if j == 0 else "normal")
-ax.set_xticks(range(len(cols))); ax.set_xticklabels(cols, fontsize=7); ax.xaxis.tick_top()
-ax.set_yticks(range(len(order))); ax.set_yticklabels([o[1] for o in order], fontsize=7)
+        ax.text(j, i, str(M[i, j]), ha="center", va="center", fontsize=9, color="black" if (j == 0 or share[i, j] < 0.45) else "white", fontweight="bold" if j == 0 else "normal")
+ax.set_xticks(range(len(cols))); ax.set_xticklabels(cols, fontsize=8.5); ax.xaxis.tick_top()
+ax.set_yticks(range(len(order))); ax.set_yticklabels([o[1] for o in order], fontsize=8.5)
 ax.set_yticks(np.arange(-.5, len(order), 1), minor=True); ax.set_xticks(np.arange(-.5, len(cols), 1), minor=True)
 ax.grid(which="minor", color="white", lw=1.5); ax.tick_params(which="both", length=0)
 for sp in ax.spines.values(): sp.set_visible(False)
-ax.set_xlabel("All %d strand A studies: %s" % (tot[0], " · ".join(str(v) for v in tot[1:])), fontsize=7)
+ax.set_xlabel("All %d strand A studies: %s" % (tot[0], " · ".join(str(v) for v in tot[1:])), fontsize=8.5)
 fig.savefig("fig_gapmap.png"); plt.close(fig)
 plt.close(fig)
